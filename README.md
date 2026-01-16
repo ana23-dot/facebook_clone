@@ -15,16 +15,6 @@ For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 
-Updating project documentation - Day 09
 
-Updating project documentation - Day 10
-
-Updating project documentation - Day 11
-
-Updating project documentation - Day 12
-
-Updating project documentation - Day 13
-
-Updating project documentation - Day 14
 
 Updating project documentation - Day 15
